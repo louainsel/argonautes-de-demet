@@ -1,0 +1,26 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Système de jeu · Argonautes de Demet</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="index.html"><span aria-hidden="true">✧</span>Argonautes de Demet</a><nav aria-label="Navigation principale"><a href="index.html">Histoire</a><a href="culture/index.html">Culture</a><a href="geographie/index.html">Géographie</a><a href="habitants/index.html">Habitants de Demet</a><a href="surnaturel/index.html">Surnaturel</a><a href="systeme.html" aria-current="page">Système de jeu</a></nav></header><script src="navigation.js"></script><main><div class="hero history"><h1>Système de jeu</h1></div><div class="cards"><a href="systeme/classes.html"><h2>Classes</h2><p>Les treize classes, leurs aptitudes et les archétypes de Demet.</p></a><a href="systeme/regles-maison.html"><h2>Règles maison</h2><p>Les variantes facultatives, dont l’Initiative Popcorn.</p></a><a href="systeme/equipement.html"><h2>Équipement</h2><p>Les armes, protections et autres objets utilisés en jeu.</p></a><a href="systeme/pestilence.html"><h2>La Pestilence</h2><p>Les règles de jeu propres à la Pestilence.</p></a></div></main><script>
+const systemeRoutes = new Map([
+  ["#vocabulaire-demet", "classes"],
+  ["#guerrier", "classes"],
+  ["#barbare", "classes"],
+  ["#magicien", "classes"],
+  ["#druide", "classes"],
+  ["#barde", "classes"],
+  ["#college-des-railleurs", "classes"],
+  ["#ensorceleur", "classes"],
+  ["#ensorceleur-celeste", "classes"],
+  ["#lettre", "classes"],
+  ["#moine", "classes"],
+  ["#pretre", "classes"],
+  ["#paladin", "classes"],
+  ["#rodeur", "classes"],
+  ["#roublard", "classes"],
+  ["#sorcier", "classes"],
+  ["#seigneur-draconique", "classes"],
+  ["#initiative-popcorn", "regles-maison"],
+]);
+const rubrique = systemeRoutes.get(location.hash);
+if (rubrique) {
+  location.replace("systeme/" + rubrique + ".html" + location.search + location.hash);
+}
+</script></body></html>
